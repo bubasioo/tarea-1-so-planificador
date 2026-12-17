@@ -1,0 +1,6 @@
+: prender_carbon : 500 :
+: comprar_carne : 1200 :
+: comprar_pan : 300 :
+: asar_longaniza : 800 : 1, 2
+: armar_choripan : 250 : 3, 4
+: servir_mesa : 100 : 5
